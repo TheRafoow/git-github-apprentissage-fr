@@ -4,8 +4,6 @@
 
 ### Git : un outil de versioning pour collaborer sur des projets en équipe
 
-![GitHub-Logo-2013](https://upload.wikimedia.org/wikipedia/commons/e/e0/Git-logo.svg)
-
 #### Git est un logiciel de gestionnaire de versions, afin que plusieurs collaborateurs puissent travailler sur un projet commun en conservant un historique des modifications et de toutes les versions de fichiers qui constituent le projet
 
 <p align="center">
