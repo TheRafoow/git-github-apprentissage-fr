@@ -1,6 +1,6 @@
 # APPRENDRE GIT & GITHUB AVEC OPENCLASSROOMS
 
-[![OpenClassrooms-Logo](https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/open-classrooms.svg)](https://openclassrooms.com/fr/)
+[![OpenClassrooms-Logo](https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/open-classrooms.svg)](https://openclassrooms.edu/fr/courses/7162856-gerez-du-code-avec-git-et-github)
 
 ### Git : un outil de versioning pour collaborer sur des projets en équipe
 
